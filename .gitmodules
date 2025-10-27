@@ -1,0 +1,3 @@
+[submodule "qgis_mcp"]
+	path = qgis_mcp
+	url = https://github.com/jjsantos01/qgis_mcp.git
